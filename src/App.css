@@ -1,0 +1,23 @@
+
+
+.swiper-button-next,
+.swiper-button-prev {
+    width: 30px;
+    height: 30px;
+    padding: 8px;
+    color: red !important;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0,0.5);
+    
+}
+
+.swiper-pagination-bullet{
+    background: white !important;
+    opacity: 1 !important;
+   
+}
+
+.swiper-pagination-bullet-active{
+    background: orange !important;
+}
